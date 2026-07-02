@@ -1,0 +1,2 @@
+[22:14:13]
+Steam is not running or the game wasn't started through Steam.
