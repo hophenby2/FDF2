@@ -1,0 +1,5 @@
+# Large game resources are kept outside Git/GitHub.
+Content/
+
+# Local Claude settings
+.claude/
